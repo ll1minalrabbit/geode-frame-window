@@ -1,0 +1,10 @@
+{
+    "geode": "v6.0.0",
+    "gd": {
+        "android": "2.2081"
+    },
+    "version": "v1.0.0",
+    "id": "ll1minal.frame_window",
+    "name": "Frame Window Counter",
+    "developer": "LL1minal"
+}
